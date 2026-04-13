@@ -22,7 +22,7 @@ function Contact() {
         <div className="flex flex-col items-center gap-8">
           <div className="flex gap-4 flex-wrap justify-center">
             <a
-              href="mailto:nikmarathe@gmail.com"
+              href="mailto:nikmarathe45@gmail.com"
               className="px-6 py-3 bg-white text-black rounded-xl font-medium hover:scale-105 transition"
             >
               Email Me
